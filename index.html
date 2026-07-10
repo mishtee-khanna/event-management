@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>EventHub</h1>
+        <button class="menu-toggle" id="mobile-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul id="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h2>Manage Events Easily</h2>
+        <p>Plan, organize and register for amazing events with EventHub.</p>
+        <button id="explore-btn">Explore Events</button>
+    </div>
+</section>
+
+<section id="events">
+    <h2 class="title">Upcoming Events</h2>
+    <div class="event-container" id="event-grid">
+        <div class="card" data-category="technology">
+            <h3>Tech Conference</h3>
+            <p><strong>Date:</strong> 20 July 2026</p>
+            <p><strong>Location:</strong> Auditorium Hall</p>
+            <button class="reg-card-btn" data-event="Tech Conference">Register</button>
+        </div>
+
+        <div class="card" data-category="concerts">
+            <h3>Music Festival</h3>
+            <p><strong>Date:</strong> 25 July 2026</p>
+            <p><strong>Location:</strong> City Ground</p>
+            <button class="reg-card-btn" data-event="Music Festival">Register</button>
+        </div>
+
+        <div class="card" data-category="sports">
+            <h3>Sports Meet</h3>
+            <p><strong>Date:</strong> 2 August 2026</p>
+            <p><strong>Location:</strong> Sports Complex</p>
+            <button class="reg-card-btn" data-event="Sports Meet">Register</button>
+        </div>
+    </div>
+</section>
+
+<section class="categories" id="categories">
+    <h2 class="title">Event Categories</h2>
+    <div class="category-box">
+        <div data-filter="concerts">🎤<h3>Concerts</h3></div>
+        <div data-filter="technology">💻<h3>Technology</h3></div>
+        <div data-filter="sports">🏆<h3>Sports</h3></div>
+        <div data-filter="all" class="active">🌟<h3>Show All</h3></div>
+    </div>
+</section>
+
+<section id="register">
+    <h2 class="title">Register For Event</h2>
+    <form id="registration-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Phone Number" required>
+        <select id="event-select" required>
+            <option value="">Select Event</option>
+            <option value="Tech Conference">Tech Conference</option>
+            <option value="Music Festival">Music Festival</option>
+            <option value="Sports Meet">Sports Meet</option>
+        </select>
+        <button type="submit">Submit Registration</button>
+    </form>
+</section>
+
+<section id="contact">
+    <h2 class="title">Contact Us</h2>
+    <p>Email: support@eventhub.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 EventHub | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
