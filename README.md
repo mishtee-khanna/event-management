@@ -2,8 +2,6 @@
 
 A clean, responsive event management landing page built with plain HTML, CSS, and JavaScript. Browse upcoming events, filter them by category, and register — all in a single-page experience with no backend or build tools required.
 
-**[Live Demo](#)** *(replace with your GitHub Pages / hosting link)*
-
 ---
 
 ## Features
